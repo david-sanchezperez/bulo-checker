@@ -1,0 +1,6 @@
+openai>=1.40
+httpx>=0.27
+requests>=2.32
+duckduckgo-search>=6.0
+trafilatura>=1.12
+python-dotenv>=1.0
